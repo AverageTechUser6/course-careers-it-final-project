@@ -9,7 +9,7 @@ ipconfig
 Purpose:
 Displays the computer's IP address, subnet mmask, and default gateway.
 
-## 2. Command:
+## 2.Network Connectivity
 ping 8.8.8.8.
 
 Purpose: Tests connectivity between your computer andan external network destination.
