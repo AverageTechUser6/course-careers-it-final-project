@@ -1,32 +1,51 @@
-Network-T-guide.mdroubleshooting.
-##Project Overview
-This project demonstrates basic windows network troubleshooting skiils using built-in command-line tools.
+# windows Network Troubleshooting Guide
+## Project Overview
+This project demonstrates basic windows network troubleshooting skiils 
+using built-in command-line tools.
+
+## Tools Used
+- Windows Command Prompt
+- ipconfig
+- ping
+- nslookup
+- ipconfig /flushdns
+- Github
 
 ## 1. IP Configuration
-Command:
-ipconfig
+**Command:** ipconfig
 
-Purpose:
-Displays the computer's IP address, subnet mmask, and default gateway.
+**Purpose:** Displays the computer's IP address, subnet mask, and default gateway.
 
 ## 2.Network Connectivity
-ping 8.8.8.8.
+**Command** ping 8.8.8.8.
 
-Purpose: Tests connectivity between your computer andan external network destination.
+**Purpose:** Tests connectivity between your computer andan external network destination.
 
 ## 3. DNS Lookup
-Command:
-nslookup google.com
+**Command:** nslookup google.com
 
-Purpose: 
-Checks whether DNS can translate a domain name into an IP address.
+**Purpose:** Checks whether DNS can translate a domain name into an IP address.
 
 ## 4. Clear DNS Cache
-Command:
-ipconfig/flushdns
+**Command:** ipconfig /flushdns
 
-Purpose:
-Clears stored DNS records to help resolve certain DNS-related problems.
+**Purpose:** Clears stored DNS records to help resolve certain DNS-related problems.
 
 ## Conclusion
+
 These commands are essential tools for diagnosing common Windows networking problems.
+
+
+## Network Test Results
+### 1. Ping Test
+**Command:** ping 8.8.8.8
+**Results:**
+- Packets Sent: 4
+- Packets Received: 4
+- Packets Lost: 0
+- Packet Loss: 0%
+- Average Response Time: 23 ms
+
+**Analysis** The ping test was successful. All four packets were
+received, indicating successful network connectivity to the destination.
+
