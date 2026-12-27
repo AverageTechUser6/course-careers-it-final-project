@@ -1,4 +1,4 @@
-# windows Network Troubleshooting Guide
+# Windows Network Troubleshooting Guide
 ## Project Overview
 This project demonstrates basic windows network troubleshooting skiils 
 using built-in command-line tools.
@@ -38,7 +38,9 @@ These commands are essential tools for diagnosing common Windows networking prob
 
 ## Network Test Results
 ### 1. Ping Test
-**Command:** ping 8.8.8.8
+**Command:** 
+  ping 8.8.8.8
+  
 **Results:**
 - Packets Sent: 4
 - Packets Received: 4
