@@ -16,10 +16,10 @@ using built-in command-line tools.
 
 **Purpose:** Displays the computer's IP address, subnet mask, and default gateway.
 
-## 2.Network Connectivity
-**Command** ping 8.8.8.8.
+## 2. Network Connectivity
+**Command:** ping 8.8.8.8
 
-**Purpose:** Tests connectivity between your computer andan external network destination.
+**Purpose:** Tests connectivity between your computer and an external network destination.
 
 ## 3. DNS Lookup
 **Command:** nslookup google.com
@@ -33,7 +33,12 @@ using built-in command-line tools.
 
 ## Conclusion
 
-These commands are essential tools for diagnosing common Windows networking problems.
+These commands are essential tools for diagnosing common Windows networking problems. I used
+commands such as ipconfig, ping, nslookup, and ipconfig /flushdns to examine network configuration,
+test connectivity, and understand DNS troubleshooting.
+
+These exercises helped develop practical troubleshooting skills and a better undertsatanding of how computers 
+communicate over anetwork.
 
 
 ## Network Test Results
