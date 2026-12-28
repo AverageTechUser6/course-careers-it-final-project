@@ -39,6 +39,13 @@ Results:
 
 ## 4. Clear DNS Cache
 **Command:** ipconfig /flushdns
+Results:
+Successfully flushed the DNS Resolver Cache.
+
+Outcome:
+The command successfully cleared the Windows DNS resolver cache.
+Administrator privileges were required to perform this operation. This demonstrates
+how to clear locally stored DNS records during network troubleshooting.
 
 **Purpose:** Clears stored DNS records to help resolve certain DNS-related problems.
 
