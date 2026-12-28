@@ -23,6 +23,17 @@ using built-in command-line tools.
 
 ## 3. DNS Lookup
 **Command:** nslookup google.com
+Results:
+- DNS Server: cdns01.comcast.net
+- DNS Server Address: 75.75.75.75
+- Domain Resolved: google.com
+- IPv4 Address: 142.251.211.46
+- IPv6: Address: 2607:f8b0:4009:812:200e
+ 
+  Outcomme:
+  The DNS lookup successfully resolved google.com into IPv4
+  and IPv6 addresses. This confirms that the DNS server was able
+  to translate the domain name into IP addresses.
 
 **Purpose:** Checks whether DNS can translate a domain name into an IP address.
 
